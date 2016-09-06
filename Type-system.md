@@ -15,6 +15,8 @@ iEEE 규칙을 따른 32비트 컴파일러라면 microprocessor operations 이 
 타입이론이나 타입 포퓰리즘 , 알고리즘의 기초구조에 영향의 미쳐.
 
 
+
+
 #Fundamentals
 -------------------------------
 정식적으로 타입으론은 타입시스템을 연구하는 거야 프로그래밍언어는 반드시 타입을 체크해야해 , 어떤방식으로든 (컴파일타임 , 주석,자동 etc)
@@ -37,5 +39,57 @@ iEEE 규칙을 따른 32비트 컴파일러라면 microprocessor operations 이 
 
 이건 추상적인것들이야 또한 사용자지정 타입으로도 만들수 있어
 
-프로그래밍 언어가 발전하면서 
+자동으로 컴파일러가 지정하든 / 프로그래머 지정 타입이든 파일시스템 밖에선 파일시스템을 어긴거밖에안됨 
+
+#Type checking
+---------------
+컴파일타임이나 런타임에 체크하게됨
+
+#Static type checking
+
+#Dynamic type checking and runtime type information[edit]
+
+#Combining static and dynamic type checking
+
+#Static and dynamic type checking in practice
+
+#"Strong" and "weak" type systems
+
+#Type safety and memory safety
+
+#Variable levels of type checking
+
+#Optional type systems
+
+#Polymorphism and types
+---------------------
+
+#Duck typing
+
+#Specialized type systems
+------------------
+
+#Dependent types
+
+#Linear types
+
+#Intersection types
+
+#Union types
+
+#Existential types
+
+#Gradual typing
+
+#Explicit or implicit declaration and inference
+--------------------
+
+#Unified type system
+--------------------
+
+#Compatibility: equivalence and subtyping
+------------------
+
+
+
 
