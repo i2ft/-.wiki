@@ -1,0 +1,1 @@
+fist-class-citizen 속성을 갇는 function을 말함
