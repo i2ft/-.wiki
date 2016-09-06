@@ -1,0 +1,1 @@
+연산 가능한 모든 오브젝트를말함(also type, object, entity, or value)
