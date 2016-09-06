@@ -1,1 +1,1 @@
-fist-class-citizen 속성을 갇는 function을 말함
+function의 리턴 값이 fist-class-citizen 속성을 가짐
