@@ -6,8 +6,8 @@ string == 문자열
 
 "asdf" 문자열
 
-
+```
 initial C++ -> only low-level controll string
 -> use diffcult -> evry year upgrade disign
--> so now
--> had many string handling
+-> so now-> had many string handling
+```
