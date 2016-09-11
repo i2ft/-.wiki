@@ -12,6 +12,6 @@ Virtual memory -> effect on overall system performance
 
 
 
-
+![a](http://i.imgur.com/3Xvik5J.png)
 
 
