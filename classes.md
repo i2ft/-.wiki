@@ -39,7 +39,7 @@ constructor -> used to construct object of a class
 
 Vector() -> replaces -> vector_init() -> eliminate problem -> uninitialized variables for a class
 
-Vector(int) defines -> objects type of class  -> argumnets int number  -> constructor defines initializes number numers;
+Vector(int) defines -> objects type of class  -> argumnets int number  -> constructor defines initializes number ;
 
 
 `.elem{new doyble[s]},sz{s}`
