@@ -1,4 +1,9 @@
 ```
+enum class Traffic_light {ggreen,yellow,red};
+```
+
+
+```
 Traffic_light& operator++(Traffic_light& t)
     //prefix incremment:++
 {
