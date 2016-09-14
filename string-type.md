@@ -11,3 +11,7 @@ initial C++ -> only low-level controll string
 -> use diffcult -> evry year upgrade disign
 -> so now-> had many string handling
 ```
+
+char array != string 
+
+구조적으로다름 
