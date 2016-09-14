@@ -21,4 +21,10 @@ To summarize the stack:
 - there is no need to manage the memory yourself, variables are allocated and freed automatically
 - the stack has size limits
 - stack variables only exist while the function that created them, is running
+- very fast access
+- don't have to explicitly de-allocate variables
+- space is managed efficiently by CPU, memory will not become fragmented
+- local variables only
+- limit on stack size (OS-dependent)
+- variables cannot be resized
 
