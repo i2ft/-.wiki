@@ -8,3 +8,15 @@ you must use malloc() or calloc() in C
 you are responsible for using free() to deallocate that memory once you don't need it any more
 
 If you fail to do this, your program will have what is known as a `memory leak`
+
+
+- variables can be accessed globally
+
+- no limit on memory size
+
+- (relatively) slower access
+
+- no guaranteed efficient use of space, memory may become fragmented over time as blocks of memory are allocated, then freed
+- you must manage memory (you're in charge of allocating and freeing variables)
+
+- variables can be resized using realloc()
